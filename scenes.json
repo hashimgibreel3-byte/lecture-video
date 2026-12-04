@@ -1,0 +1,47 @@
+{
+  "voice": "ar-EG-ShakirNeural",
+  "scenes": [
+    {
+      "title": true,
+      "heading": "Adult Sarcomas — شرح مبسط",
+      "bullets": ["ساركوما العظام والأنسجة الرخوة", "أهم النقاط العملية للمراجعة"],
+      "narration": "السلام عليكم. في الفيديو دا حنتكلم عن الساركوما عند الكبار: ساركوما العظام والأنسجة الرخوة، وأهم النقاط العملية في التشخيص والعلاج."
+    },
+    {
+      "heading": "الساركوما — شنو؟",
+      "bullets": [
+        "أورام خبيثة من الأنسجة الرخوة أو العظم",
+        "نادرة: حوالي 1% من أورام الكبار الصلبة",
+        "النوع النسيجي والدرجة بحددو العلاج"
+      ],
+      "narration": "الساركوما أورام خبيثة تنشأ من الأنسجة الرخوة أو العظام. نادرة، حوالي واحد في المية من الأورام الصلبة عند الكبار. أهم حاجة إن نوع الورم النسيجي ودرجته هما اللي بيحددو خطة العلاج."
+    },
+    {
+      "heading": "Osteosarcoma",
+      "bullets": [
+        "أكثر ورم عظمي خبيث عند الشباب",
+        "MAP أو Cisplatin + Doxorubicin",
+        "الجراحة أساس + كيميائي قبله وبعده"
+      ],
+      "narration": "بالنسبة للـ Osteosarcoma، أكتر ورم عظمي خبيث عند الشباب. الأنظمة المعتمدة هي MAP أو Cisplatin مع Doxorubicin. الجراحة هي الأساس، والكيميائي يجي قبلها وبعدها. لو المريض فوق الأربعين، عادة بنستغنى عن الـ high dose methotrexate."
+    },
+    {
+      "heading": "High-dose Methotrexate",
+      "bullets": [
+        "Leucovorin rescue ضروري خلال 42 ساعة",
+        "بول pH ≥ 7 وترطيب 2–3 لتر/م²/يوم",
+        "أوقف Thiazides و NSAIDs و PPIs و Sulfa"
+      ],
+      "narration": "الـ high dose methotrexate دواء خطير لو ما اتعمل ليه rescue. لازم leucovorin خلال اثنين وأربعين ساعة، وبول قلوي pH سبعة أو أكثر، وترطيب قوي. وأوقف الـ Thiazides والـ NSAIDs والـ PPIs والـ Sulfonamides قبل العلاج."
+    },
+    {
+      "heading": "GIST",
+      "bullets": [
+        "KIT / PDGFRA mutations",
+        "Imatinib 3 سنوات لو الخطر عالي",
+        "ثم Sunitinib ← Regorafenib ← Ripretinib"
+      ],
+      "narration": "وفي الـ GIST، الطفرات في KIT أو PDGFRA هي اللي بتحكم العلاج. بعد الجراحة، الـ imatinib لمدة تلات سنوات لو الخطر عالي. ولو المرض منتشر، الخطوط هي Sunitinib ثم Regorafenib ثم Ripretinib."
+    }
+  ]
+}
